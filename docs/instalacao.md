@@ -94,3 +94,77 @@ e pressiona Enter.
 :::tip
 Para terminar a execução da aplicação, seleciona a opção 0.
 :::
+## Exemplo de utilização
+
+### 1. Criar um evento
+
+Seleciona a opção 1 do menu principal e introduz os dados do evento.
+
+```text
+Nome: Festival de Verão
+Descrição: Festival de música
+Local: Faro
+Data (DD/MM/AAAA): 15/07/2027
+Capacidade máxima: 500
+Orçamento (€): 5000
+```
+
+### 2. Registar uma despesa
+
+Seleciona a opção 5 e escolhe o número correspondente ao evento criado.
+
+```text
+Categoria (ex.: equipamento): Equipamento
+Descrição da despesa: Aluguer de equipamento de som
+Valor (€): 1200
+```
+
+### 3. Consultar o orçamento
+
+Seleciona a opção 7 e escolhe o evento.
+
+O resultado esperado para este exemplo é:
+
+| Informação | Valor |
+|---|---:|
+| Orçamento previsto | 5000 € |
+| Total gasto | 1200 € |
+| Disponível | 3800 € |
+
+### 4. Registar bilhetes vendidos
+
+Seleciona a opção 9 e introduz o ID do evento apresentado na lista.
+
+```text
+Quantidade de bilhetes vendidos: 100
+Preço de cada bilhete (€): 20
+```
+
+O programa calcula automaticamente o total da venda, que neste exemplo
+corresponde a 2000 €.
+
+## Armazenamento dos dados
+
+A aplicação utiliza ficheiros JSON para guardar a informação.
+
+| Ficheiro | Informação armazenada |
+|---|---|
+| `eventos.json` | Dados dos eventos |
+| `bilhetes.json` | Vendas de bilhetes |
+| `fornecedores.json` | Dados dos fornecedores |
+
+:::tip
+Os dados guardados podem ser recuperados quando a aplicação
+é executada novamente.
+:::
+
+## Resolução de problemas
+
+| Problema | Solução |
+|---|---|
+| Comando Python não reconhecido | Confirmar a instalação do Python. |
+| Ficheiro main.py não encontrado | Confirmar que o terminal está na pasta correta. |
+| Data inválida | Introduzir uma data real no formato DD/MM/AAAA. |
+| Quantidade de bilhetes inválida | Introduzir um número inteiro superior a zero. |
+| Evento não encontrado | Confirmar o ID do evento selecionado. |
+| Opção inválida | Introduzir uma das opções apresentadas no menu. |
