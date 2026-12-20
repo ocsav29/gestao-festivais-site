@@ -27,7 +27,38 @@ Para verificar se o Python está instalado, executa:
 ```bash
 python --version
 ```
+## Obter a aplicação
 
+O código-fonte está disponível no [repositório GitHub do projeto](https://github.com/ocsav29/gestao_de_festivais).
+
+Existem duas formas de obter a aplicação.
+
+### Opção 1 — Clonar o repositório
+
+Abre o terminal e executa:
+
+```bash
+git clone https://github.com/ocsav29/gestao_de_festivais.git
+cd gestao_de_festivais
+```
+
+### Opção 2 — Descarregar o projeto
+
+1. Acede ao repositório no GitHub.
+2. Carrega no botão **Code**.
+3. Seleciona **Download ZIP**.
+4. Extrai os ficheiros.
+5. Abre a pasta do projeto no terminal.
+
+## Instalação
+
+Certifica-te de que tens o Python 3 instalado e que te encontras
+na pasta que contém o ficheiro `main.py`.
+
+:::warning
+Não separes o ficheiro main.py dos restantes ficheiros Python,
+pois a aplicação necessita desses módulos para funcionar.
+:::
 ## Execução da aplicação
 
 Abre o terminal na pasta da aplicação e executa:
