@@ -40,3 +40,22 @@ Se o número não for válido, a edição é cancelada:
 | Orçamento | Número igual ou superior a zero (aceita vírgula, ex.: `1500,50`) |
 
 Se um valor não for válido, a aplicação mostra uma mensagem de erro e **volta a perguntar**.
+
+## Como guardar as alterações
+
+Para cada campo, a aplicação mostra o **valor atual entre `[ ]`**:
+
+> Nome [Festival de Verão]:
+
+- Para **manter** o valor, carrega-se só em **Enter**.
+- Para **alterar**, escreve-se o novo valor e carrega-se em **Enter**.
+
+O evento só é alterado **no fim**, depois de todos os campos terem valores válidos. Em seguida, as alterações são gravadas automaticamente no ficheiro `eventos.json`.
+
+:::tip Dica
+Para mudar só um campo (por exemplo, a data), basta carregar em **Enter** em todos os outros.
+:::
+
+:::warning Atenção
+Se o programa for fechado a meio da edição, por exemplo com `Ctrl+C`, **nenhuma alteração é guardada**, porque o evento só é atualizado no fim.
+:::
