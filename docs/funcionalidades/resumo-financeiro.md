@@ -25,3 +25,29 @@ Conforme o resultado, a aplicação indica a situação do evento:
 | Maior que 0 | **Lucro** |
 | Menor que 0 | **Prejuízo** |
 | Igual a 0 | **Sem lucro nem prejuízo** |
+
+## Exemplo de utilização
+
+No Festival de Verão registaram-se duas despesas (300,00 € de som e 150,50 € de segurança) e foram vendidos 40 bilhetes a 15 €. Na Noite de Jazz ainda não há despesas nem vendas.
+
+```text
+=== RESUMO FINANCEIRO ===
+
+Festival de Verão (15/07/2027)
+  Despesas: 450.50 €
+  Receitas: 600.00 €
+  Lucro estimado: 149.50 € (Lucro)
+
+Noite de Jazz (10/08/2027)
+  Despesas: 0.00 €
+  Receitas: 0.00 €
+  Lucro estimado: 0.00 € (Sem lucro nem prejuízo)
+```
+
+:::tip Dica
+Para comparar os gastos com o **orçamento previsto** do evento, usa também a opção `7 - Consultar orçamento`.
+:::
+
+:::caution Lucro *estimado*
+O lucro é **estimado** porque só conta as despesas e as vendas registadas até ao momento. Se ainda faltarem registar despesas ou bilhetes, o valor real será diferente.
+:::
