@@ -59,3 +59,45 @@ Os eventos criados antes de existir esta funcionalidade ainda não têm a lista 
 :::warning Evento lotado
 Quando o número de participantes atinge a capacidade do evento, aparece `Este evento está lotado. Não é possível inscrever mais participantes.` e **não são pedidos dados**.
 :::
+
+## Exemplo de utilização
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+<Tabs>
+  <TabItem value="inscricao" label="Inscrição com sucesso" default>
+
+```text
+=== REGISTAR PARTICIPANTE ===
+1 - Festival de Verão (15/07/2027)
+2 - Noite de Jazz (10/08/2027)
+0 - Cancelar
+
+Número do evento: 1
+
+Lugares ocupados: 2/3
+Nome do participante: Eva
+Contacto (telefone ou email): 933333333
+
+Participante 'Eva' inscrito no evento 'Festival de Verão'.
+Lugares ocupados: 3/3
+```
+
+  </TabItem>
+  <TabItem value="lotado" label="Evento lotado">
+
+```text
+=== REGISTAR PARTICIPANTE ===
+1 - Festival de Verão (15/07/2027)
+2 - Noite de Jazz (10/08/2027)
+0 - Cancelar
+
+Número do evento: 1
+
+Lugares ocupados: 3/3
+Este evento está lotado. Não é possível inscrever mais participantes.
+```
+
+  </TabItem>
+</Tabs>
