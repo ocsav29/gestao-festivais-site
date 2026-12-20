@@ -58,4 +58,34 @@ Para mudar só um campo (por exemplo, a data), basta carregar em **Enter** em to
 
 :::warning Atenção
 Se o programa for fechado a meio da edição, por exemplo com `Ctrl+C`, **nenhuma alteração é guardada**, porque o evento só é atualizado no fim.
+
+## Exemplo de utilização
+
+Neste exemplo muda-se a data e a capacidade do evento, e mantêm-se os outros campos. Na data, o primeiro valor escrito não é válido.
+
+```text
+Escolhe uma opção: 3
+
+=== EDITAR EVENTO ===
+1 - Festival de Verão (15/07/2027)
+2 - Noite de Jazz (10/08/2027)
+
+Número do evento a editar: 1
+
+Carrega em Enter para manter o valor que está entre [ ].
+Nome [Festival de Verão]:
+Descrição [Música ao ar livre]:
+Local [Faro]:
+Data (DD/MM/AAAA) [15/07/2027]: 31/02/2027
+Data inválida. Usa DD/MM/AAAA com uma data real.
+Data (DD/MM/AAAA) [15/07/2027]: 22/07/2027
+Capacidade máxima [500]: 800
+Orçamento (€) [2000.0]:
+
+Evento 'Festival de Verão' atualizado com sucesso!
+```
+
+## Ligações
+
+- [Código no GitHub (aplicação do TP2)](https://github.com/ocsav29/gestao_de_festivais)
 :::
