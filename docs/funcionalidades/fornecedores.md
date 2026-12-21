@@ -52,3 +52,48 @@ Se um evento não tiver fornecedores, aparece `Sem fornecedores associados.`
 :::info
 Se um fornecedor associado deixar de existir na lista de fornecedores, a consulta mostra `Fornecedor não encontrado (pode ter sido removido).` em vez de dar erro.
 :::
+
+## Exemplos de utilização
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+<Tabs>
+  <TabItem value="associar" label="Associar (opção 12)" default>
+
+```text
+=== ASSOCIAR FORNECEDOR A EVENTO ===
+
+Escolhe o evento:
+1 - Festival de Verão (15/07/2027)
+2 - Noite de Jazz (10/08/2027)
+0 - Cancelar
+
+Número do evento: 1
+
+Escolhe o fornecedor:
+1 - SomPro (Som)
+2 - SeguraMais (Segurança)
+0 - Cancelar
+
+Número do fornecedor: 2
+
+Fornecedor 'SeguraMais' (Segurança) associado ao evento 'Festival de Verão'.
+```
+
+  </TabItem>
+  <TabItem value="consultar" label="Consultar (opção 13)">
+
+```text
+=== FORNECEDORES POR EVENTO ===
+
+Festival de Verão (15/07/2027)
+  - Som: SomPro (contacto: 912345678)
+  - Segurança: SeguraMais (contacto: seg@email.pt)
+
+Noite de Jazz (10/08/2027)
+  Sem fornecedores associados.
+```
+
+  </TabItem>
+</Tabs>
