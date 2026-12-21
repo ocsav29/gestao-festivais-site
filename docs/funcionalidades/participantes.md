@@ -56,7 +56,7 @@ Os participantes são guardados **dentro do próprio evento**, numa lista chamad
 Os eventos criados antes de existir esta funcionalidade ainda não têm a lista `participantes`. A lista é criada automaticamente na primeira inscrição.
 :::
 
-:::warning Evento lotado
+:::warning[Evento lotado]
 Quando o número de participantes atinge a capacidade do evento, aparece `Este evento está lotado. Não é possível inscrever mais participantes.` e **não são pedidos dados**.
 :::
 
