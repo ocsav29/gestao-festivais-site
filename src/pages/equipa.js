@@ -1,5 +1,6 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import styles from './equipa.module.css';
 
 // Lista com os elementos da equipa e o que cada um fez
 const membros = [
@@ -20,6 +21,11 @@ const membros = [
   },
 ];
 
+// Devolve as iniciais do nome (ex.: "Miguel Palma" -> "MP")
+function iniciais(nome) {
+  return nome.split(' ').map((parte) => parte[0]).join('');
+}
+
 export default function Equipa() {
   return (
     <Layout title="Equipa" description="Conhece a equipa do projeto Gestão de Festivais">
@@ -31,14 +37,17 @@ export default function Equipa() {
           Festivais na unidade curricular de Ambientes de Desenvolvimento Colaborativo.
         </p>
 
-        {/* Cria uma secção para cada elemento da lista "membros" */}
-        {membros.map((membro) => (
-          <section key={membro.nome}>
-            <h2>{membro.nome}</h2>
-            <p><strong>Aplicação (TP2):</strong> {membro.tp2}</p>
-            <p><strong>Site (TP3):</strong> {membro.tp3}</p>
-          </section>
-        ))}
+      {/* Um cartão para cada elemento da lista "membros" */}
+     <div className={styles.grelha}>
+       {membros.map((membro) => (
+         <div key={membro.nome} className={styles.cartao}>
+           <div className={styles.avatar}>{iniciais(membro.nome)}</div>
+           <h2>{membro.nome}</h2>
+           <p><strong>Aplicação (TP2):</strong> {membro.tp2}</p>
+           <p><strong>Site (TP3):</strong> {membro.tp3}</p>
+         </div>
+       ))}
+     </div>
       </main>
     </Layout>
   );
