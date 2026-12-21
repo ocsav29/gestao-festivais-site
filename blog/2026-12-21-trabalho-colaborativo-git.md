@@ -34,3 +34,36 @@ git push
 ```
 
 Assim, o histórico mostra a evolução de cada funcionalidade e, se algo correr mal, é fácil voltar atrás.
+
+## Pull requests e merges
+
+Quando uma tarefa ficava pronta, enviávamos o ramo para o GitHub e abríamos um ***pull request*** (PR) para o `main`. No PR descrevíamos o que foi feito e escrevíamos `Closes #N`, para a *issue* da tarefa fechar automaticamente.
+
+Depois fazia-se o ***merge***, que junta o ramo ao `main`.
+
+## Resolução de conflitos
+
+Um **conflito** acontece quando duas pessoas alteram **as mesmas linhas** do mesmo ficheiro. No nosso caso, aconteceu no menu do `main.py`: dois elementos escolheram ao mesmo tempo o número `7` para opções diferentes.
+
+O Git marcou o conflito assim:
+
+```text
+<<<<<<< HEAD
+        print("7 - Registar participante")
+=======
+        print("7 - Consultar orçamento")
+>>>>>>> origin/main
+```
+
+- Entre `<<<<<<<` e `=======` está a versão do nosso ramo.
+- Entre `=======` e `>>>>>>>` está a versão do `main`.
+
+Resolvemos **ficando com as duas opções** e mudando a nossa para o número `8`. Depois apagámos as marcas, testámos a aplicação e fizemos *commit* do *merge*.
+
+import Admonition from '@theme/Admonition';
+
+<Admonition type="tip" title="O que aprendemos">
+
+Fazer o **merge logo a seguir ao pull request**. Quanto mais tempo um ramo fica por juntar, mais o `main` muda entretanto e mais conflitos aparecem.
+
+</Admonition>
