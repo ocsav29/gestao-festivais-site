@@ -30,3 +30,21 @@
   align-items: center;
   justify-content: center;
 }
+
+/* Zona das etiquetas das tecnologias */
+.tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+/* Cada tecnologia aparece como uma "etiqueta" arredondada */
+.etiqueta {
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}

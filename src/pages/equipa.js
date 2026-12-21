@@ -21,6 +21,12 @@ const membros = [
   },
 ];
 
+// Tecnologias e ferramentas usadas no projeto
+const tecnologias = [
+  'Python', 'JSON', 'Git', 'GitHub', 'Trello',
+  'VS Code', 'Docusaurus', 'Markdown', 'JavaScript (React)',
+];
+
 // Devolve as iniciais do nome (ex.: "Miguel Palma" -> "MP")
 function iniciais(nome) {
   return nome.split(' ').map((parte) => parte[0]).join('');
@@ -48,6 +54,12 @@ export default function Equipa() {
          </div>
        ))}
      </div>
+             <h2 style={{ textAlign: 'center' }}>Tecnologias utilizadas</h2>
+        <div className={styles.tecnologias}>
+          {tecnologias.map((tecnologia) => (
+            <span key={tecnologia} className={styles.etiqueta}>{tecnologia}</span>
+          ))}
+        </div>
       </main>
     </Layout>
   );
