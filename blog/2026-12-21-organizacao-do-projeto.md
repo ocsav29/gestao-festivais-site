@@ -16,3 +16,26 @@ A ideia foi criar uma aplicação que ajudasse a **organizar festivais e eventos
 No **TP1** usámos a metodologia **Agile/Scrum** e construímos o *backlog* do produto no **Trello**, com as *user stories* da aplicação, como por exemplo:
 
 > Como utilizador, quero editar os dados de um evento, para atualizar as suas informações sempre que necessário.
+
+## Objetivos do TP2
+
+No TP2 o objetivo era **implementar a aplicação em Python**, com estas regras:
+
+- funcionar **apenas na consola** (sem interfaces gráficas nem frameworks web);
+- incluir as operações **CRUD** (*Create, Read, Update, Delete*: criar, consultar, editar e eliminar);
+- **documentar o código** (docstrings e comentários);
+- usar **Git** em todo o desenvolvimento: ramos, *commits*, *pull requests* e *merges*.
+
+Os dados ficam guardados em ficheiros **JSON**, para não se perderem quando se fecha a aplicação.
+
+## Como dividimos o trabalho
+
+Cada elemento ficou com várias *user stories* do *backlog* e trabalhou em **ramos próprios**:
+
+| Elemento | Funcionalidades desenvolvidas |
+|---|---|
+| Vasco Silva | Criar e eliminar eventos, despesas, fornecedores, orçamento e gravação em JSON |
+| Tomás Cruz | Consultar eventos e registar bilhetes vendidos |
+| Miguel Palma | Editar eventos, participantes, receita dos bilhetes, resumo financeiro e associação de fornecedores |
+
+Para conhecer melhor cada um, vê a página da [Equipa](/equipa). Para saber como funciona cada funcionalidade, consulta a [documentação](/docs/intro).
