@@ -1,19 +1,44 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
+projeto:
+  label: Projeto
+  permalink: /projeto
+  description: Publicações sobre o projeto Gestão de Festivais.
 
-hello:
-  label: Hello
-  permalink: /hello
-  description: Hello tag description
+organizacao:
+  label: Organização
+  permalink: /organizacao
+  description: Como o grupo organizou e dividiu o trabalho.
+
+scrum:
+  label: Scrum
+  permalink: /scrum
+  description: Uso da metodologia Agile/Scrum no projeto.
+
+git:
+  label: Git
+  permalink: /git
+  description: Controlo de versões com Git.
+
+github:
+  label: GitHub
+  permalink: /github
+  description: Issues, pull requests e repositório remoto no GitHub.
+
+colaboracao:
+  label: Colaboração
+  permalink: /colaboracao
+  description: Trabalho colaborativo entre os elementos do grupo.
 
 docusaurus:
   label: Docusaurus
   permalink: /docusaurus
-  description: Docusaurus tag description
+  description: Criação do site com Docusaurus.
 
-hola:
-  label: Hola
-  permalink: /hola
-  description: Hola tag description
+tp3:
+  label: TP3
+  permalink: /tp3
+  description: Desenvolvimento do site no TP3.
+
+markdown:
+  label: Markdown
+  permalink: /markdown
+  description: Utilização de Markdown na documentação e no blog.
