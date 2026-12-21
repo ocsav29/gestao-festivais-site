@@ -44,10 +44,10 @@ Noite de Jazz (10/08/2027)
   Lucro estimado: 0.00 € (Sem lucro nem prejuízo)
 ```
 
-:::tip Dica
+:::tip[Dica]
 Para comparar os gastos com o **orçamento previsto** do evento, usa também a opção `7 - Consultar orçamento`.
 :::
 
-:::caution Lucro *estimado*
+:::caution[Lucro *estimado*]
 O lucro é **estimado** porque só conta as despesas e as vendas registadas até ao momento. Se ainda faltarem registar despesas ou bilhetes, o valor real será diferente.
 :::
