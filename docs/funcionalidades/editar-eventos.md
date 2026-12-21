@@ -52,11 +52,11 @@ Para cada campo, a aplicação mostra o **valor atual entre `[ ]`**:
 
 O evento só é alterado **no fim**, depois de todos os campos terem valores válidos. Em seguida, as alterações são gravadas automaticamente no ficheiro `eventos.json`.
 
-:::tip Dica
+:::tip[Dica]
 Para mudar só um campo (por exemplo, a data), basta carregar em **Enter** em todos os outros.
 :::
 
-:::warning Atenção
+:::warning[Atenção]
 Se o programa for fechado a meio da edição, por exemplo com `Ctrl+C`, **nenhuma alteração é guardada**, porque o evento só é atualizado no fim.
 
 ## Exemplo de utilização
