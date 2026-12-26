@@ -43,3 +43,41 @@ total = quantidade * preco
 :::warning
 É necessário criar pelo menos um evento antes de registar bilhetes.
 :::
+
+## Exemplo de utilização
+
+Considerando uma venda de 100 bilhetes a 20 € cada,
+a aplicação apresenta o seguinte resultado:
+
+```text
+=== RESUMO DA VENDA ===
+Evento: Festival de Verão
+Quantidade vendida: 100
+Preço por bilhete: 20.00 €
+Total da venda: 2000.00 €
+
+Venda de bilhetes registada com sucesso!
+```
+
+## Armazenamento das vendas
+
+As vendas são guardadas no ficheiro `bilhetes.json`,
+permitindo recuperar os dados em futuras execuções.
+
+Cada registo contém o ID do evento, a quantidade vendida,
+o preço unitário e o valor total da venda.
+
+## Consulta da receita
+
+Para consultar a receita dos bilhetes, seleciona a opção 10
+do menu principal.
+
+A aplicação apresenta a quantidade de bilhetes vendidos
+e a receita de cada evento, bem como a receita total.
+
+Para mais informações, consulta a documentação sobre
+[receita dos bilhetes](./receita.md).
+
+:::tip
+É possível registar várias vendas de bilhetes para o mesmo evento.
+:::
